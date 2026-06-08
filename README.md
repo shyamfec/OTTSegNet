@@ -1,1 +1,1 @@
-OTTSegNet :Code of An Optimized Transidual Transformer based Segmentation Network for Multiple Objects Extraction from Cartosat-2E Satellite Images. IEEE TGRS (Submitted)  Coming soon
+OTTSegNet :Code of An Optimized Deep Learning based Segmentation Framework for Land-Use Mapping from Cartosat-2S Satellite Images. Remote Sensing Applications: Society and Environment, Elsevier Publisher  Coming soon
